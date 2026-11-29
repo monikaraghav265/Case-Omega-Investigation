@@ -1,0 +1,18 @@
+# Windows Security / System events collected from SIEM and DC-01 (synthetic exercise data) - IST
+2026-11-18 14:21:40 | WS-BILL-07 | 4698 | Scheduled task created | Task=\OfficeUpdateSync | User=OMEGA\r.sharma
+2026-11-20 23:41:05 | FS-01 | 4625 | Failed logon | Account=svc_backup | LogonType=10 | Source=10.20.4.37
+2026-11-20 23:41:19 | FS-01 | 4625 | Failed logon | Account=svc_backup | LogonType=10 | Source=10.20.4.37
+2026-11-20 23:42:02 | FS-01 | 4625 | Failed logon | Account=Administrator | LogonType=10 | Source=10.20.4.37
+2026-11-20 23:43:47 | FS-01 | 4625 | Failed logon | Account=svc_backup | LogonType=10 | Source=10.20.4.37
+2026-11-20 23:48:19 | FS-01 | 4624 | Successful logon | Account=OMEGA\svc_backup | LogonType=10 | Source=10.20.4.37
+2026-11-21 02:34:52 | DC-01 | 4624 | Successful logon | Account=OMEGA\svc_backup | LogonType=3 | Source=10.20.4.37
+2026-11-21 02:35:30 | DC-01 | 4672 | Special privileges assigned | Account=OMEGA\svc_backup
+2026-11-21 02:41:15 | DC-01 | 4720 | User account created | NewAccount=helpdesk_adm2 | By=OMEGA\svc_backup
+2026-11-21 02:41:48 | DC-01 | 4728 | Member added to security-enabled global group | Group=Domain Admins | Member=helpdesk_adm2
+2026-11-22 00:40:21 | BKP-01 | 7036 | Service stopped | Service=BackupAgentSvc
+2026-11-22 00:43:09 | BKP-01 | 4688 | Process created | CommandLine="wbadmin delete catalog -quiet" | Account=OMEGA\helpdesk_adm2
+2026-11-22 01:05:44 | FS-01 | 5001 | Real-time protection disabled | Product=Windows Defender
+2026-11-22 01:28:03 | FS-01 | 7045 | Service installed | Service=OmegaSvc | ImagePath=C:\ProgramData\omg\svc_update.exe
+2026-11-22 01:28:09 | EHR-DB-01 | 7045 | Service installed | Service=OmegaSvc | ImagePath=C:\ProgramData\omg\svc_update.exe
+2026-11-22 01:28:14 | PACS-01 | 7045 | Service installed | Service=OmegaSvc | ImagePath=C:\ProgramData\omg\svc_update.exe
+2026-11-22 01:58:36 | FS-01 | 1102 | Audit log cleared | By=OMEGA\helpdesk_adm2

@@ -1,0 +1,11 @@
+# Sysmon operational telemetry (synthetic exercise data) - IST
+2026-11-18 14:19:33 | WS-BILL-07 | EID1 | Process create | Parent=EXCEL.EXE | Image=powershell.exe | CommandLine="powershell.exe -nop -w hidden -enc JABjAD0A...[truncated]"
+2026-11-18 14:20:02 | WS-BILL-07 | EID3 | Network connect | Image=powershell.exe | Dst=203.0.113.45:443
+2026-11-18 14:20:41 | WS-BILL-07 | EID11 | File created | Path=C:\Users\r.sharma\AppData\Roaming\ofcsync\ofcsync.exe
+2026-11-19 03:02:11 | WS-BILL-07 | EID10 | Process access | Source=ofcsync.exe | Target=lsass.exe | GrantedAccess=0x1410
+2026-11-22 01:30:12 | FS-01 | EID1 | Process create | Parent=svc_update.exe | Image=vssadmin.exe | CommandLine="vssadmin delete shadows /all /quiet"
+2026-11-22 01:30:15 | FS-01 | EID1 | Process create | Parent=svc_update.exe | Image=bcdedit.exe | CommandLine="bcdedit /set {default} recoveryenabled No"
+2026-11-22 01:30:19 | FS-01 | EID11 | File created | Path=D:\Shares\Radiology\scan_00231.dcm.omegacrypt
+2026-11-22 01:30:19 | FS-01 | EID11 | File created | Path=D:\Shares\Billing\claims_2026_Q3.xlsx.omegacrypt
+2026-11-22 01:30:20 | FS-01 | EID11 | File created | Path=D:\Shares\Pharmacy\stock_register.mdb.omegacrypt
+2026-11-22 02:10:44 | FS-01 | EID11 | File created | Path=D:\Shares\RESTORE_FILES_README.txt

@@ -1,0 +1,25 @@
+timestamp_ist,phase,host,event,source,mitre_attack
+2026-11-18 14:12:07,Initial Access,Mail gateway,Phishing email with macro attachment delivered to 4 billing staff,email_gateway.log,T1566.001
+2026-11-18 14:19:33,Execution,WS-BILL-07,Excel macro launches hidden encoded PowerShell,sysmon.log,T1204.002 / T1059.001
+2026-11-18 14:20:02,Command and Control,WS-BILL-07,Loader downloaded from 203.0.113.45 over HTTPS,firewall.log,T1105
+2026-11-18 14:21:40,Persistence,WS-BILL-07,Scheduled task OfficeUpdateSync created,windows_security.log,T1053.005
+2026-11-19 02:15:00,Command and Control,WS-BILL-07,Periodic beaconing (~5 min) to C2 begins,firewall.log,T1071.001
+2026-11-19 03:02:11,Credential Access,WS-BILL-07,LSASS memory accessed (credential dumping),sysmon.log,T1003.001
+2026-11-20 23:48:19,Lateral Movement,FS-01,RDP logon with svc_backup after failed attempts,windows_security.log,T1021.001 / T1078
+2026-11-21 01:10:05,Discovery,Network,SMB sweep of 214 hosts,firewall.log,T1046
+2026-11-21 02:34:52,Privilege Escalation,DC-01,svc_backup logs on to domain controller,windows_security.log,T1078.002
+2026-11-21 02:41:48,Persistence,DC-01,Rogue account helpdesk_adm2 added to Domain Admins,windows_security.log,T1136.002
+2026-11-21 03:50:14,Exfiltration,FS-01,38.2 GB uploaded to 198.51.100.77 (until 06:35),firewall.log,T1041
+2026-11-22 00:40:21,Impact preparation,BKP-01,Backup service stopped,windows_security.log,T1489
+2026-11-22 00:43:09,Impact preparation,BKP-01,Backup catalog deleted,windows_security.log,T1490
+2026-11-22 01:05:44,Defense Evasion,FS-01,Defender real-time protection disabled,windows_security.log,T1562.001
+2026-11-22 01:28:03,Execution,Servers,OmegaSvc ransomware service installed remotely,windows_security.log,T1569.002
+2026-11-22 01:30:12,Impact,FS-01,Shadow copies deleted and recovery disabled,sysmon.log,T1490
+2026-11-22 01:30:19,Impact,FS-01,Mass encryption begins (.omegacrypt),sysmon.log,T1486
+2026-11-22 01:58:36,Defense Evasion,FS-01,Security event log cleared,windows_security.log,T1070.001
+2026-11-22 02:10:44,Impact,FS-01,Ransom note dropped,sysmon.log,T1486
+2026-11-22 02:47:00,Detection,EHR-DB-01,Night-shift IT notices EHR login failures,incident_ticket,-
+2026-11-22 02:55:00,Response,All,Incident declared and IR plan activated,incident_ticket,-
+2026-11-22 03:05:12,Containment,Network,VLAN isolation applied,firewall.log,-
+2026-11-22 03:40:00,Evidence Collection,FS-01,Live RAM capture before any shutdown,chain_of_custody,-
+2026-11-22 05:45:00,Reporting,CERT-In,Incident reported to CERT-In (within 6 hours of detection),incident_ticket,-

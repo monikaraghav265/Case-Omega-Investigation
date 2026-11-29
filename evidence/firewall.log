@@ -1,0 +1,17 @@
+# Firewall / NetFlow extract (synthetic exercise data) - IST
+2026-11-18 14:20:02 | ALLOW | 10.20.4.37 | 203.0.113.45 | tcp/443 | bytes_out=18430 | note=newly-registered-domain, uncategorized
+2026-11-19 02:15:00 | ALLOW | 10.20.4.37 | 203.0.113.45 | tcp/443 | bytes_out=512 | note=periodic beacon (~5 min interval)
+2026-11-19 02:20:04 | ALLOW | 10.20.4.37 | 203.0.113.45 | tcp/443 | bytes_out=512 | note=periodic beacon (~5 min interval)
+2026-11-19 02:24:58 | ALLOW | 10.20.4.37 | 203.0.113.45 | tcp/443 | bytes_out=512 | note=periodic beacon (~5 min interval)
+2026-11-19 02:30:07 | ALLOW | 10.20.4.37 | 203.0.113.45 | tcp/443 | bytes_out=512 | note=periodic beacon (~5 min interval)
+2026-11-19 02:35:01 | ALLOW | 10.20.4.37 | 203.0.113.45 | tcp/443 | bytes_out=512 | note=periodic beacon (~5 min interval)
+2026-11-19 02:39:56 | ALLOW | 10.20.4.37 | 203.0.113.45 | tcp/443 | bytes_out=512 | note=periodic beacon (~5 min interval)
+2026-11-21 01:10:05 | ALLOW | 10.20.4.37 | 10.20.0.0/16 | tcp/445 | hosts_contacted=214 | note=IPS: SMB sweep in 140 s
+2026-11-21 03:50:14 | ALLOW | 10.20.8.10 (FS-01) | 198.51.100.77 | tcp/443 | bytes_out=6.1 GB | note=large upload, interval until 04:20
+2026-11-21 04:20:14 | ALLOW | 10.20.8.10 (FS-01) | 198.51.100.77 | tcp/443 | bytes_out=7.4 GB | note=large upload, interval until 04:50
+2026-11-21 04:50:14 | ALLOW | 10.20.8.10 (FS-01) | 198.51.100.77 | tcp/443 | bytes_out=6.8 GB | note=large upload, interval until 05:20
+2026-11-21 05:20:14 | ALLOW | 10.20.8.10 (FS-01) | 198.51.100.77 | tcp/443 | bytes_out=7.9 GB | note=large upload, interval until 05:50
+2026-11-21 05:50:14 | ALLOW | 10.20.8.10 (FS-01) | 198.51.100.77 | tcp/443 | bytes_out=6.9 GB | note=large upload, interval until 06:20
+2026-11-21 06:20:14 | ALLOW | 10.20.8.10 (FS-01) | 198.51.100.77 | tcp/443 | bytes_out=3.1 GB | note=large upload, interval until 06:35
+2026-11-21 06:35:00 | SUMMARY | 10.20.8.10 (FS-01) | 198.51.100.77 | tcp/443 | total_bytes_out=38.2 GB | note=data exfiltration (6.1+7.4+6.8+7.9+6.9+3.1)
+2026-11-22 03:05:12 | ADMIN | VLAN-ISOLATION policy applied to server and clinical VLANs | note=containment

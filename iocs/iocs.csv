@@ -1,0 +1,17 @@
+type,value,context
+ipv4,203.0.113.45,Loader download and C2 beaconing (documentation-range address used for this exercise)
+ipv4,198.51.100.77,Data exfiltration destination (documentation-range address used for this exercise)
+domain,medi-claims-portal[.]example,Spoofed sender domain of phishing email
+domain,mail-relay-nv[.]example,Reply-To domain in phishing email
+file,Insurance_Claim_Batch_NV4471.xlsm,Malicious macro-enabled attachment
+file,%APPDATA%\ofcsync\ofcsync.exe,Loader / credential-dumping implant
+file,C:\ProgramData\omg\svc_update.exe,OmegaCrypt ransomware payload
+service,OmegaSvc,Service used to launch ransomware on servers
+scheduled_task,\OfficeUpdateSync,Persistence on WS-BILL-07
+account,svc_backup,Compromised service account
+account,helpdesk_adm2,Rogue Domain Admin account created by attacker
+extension,.omegacrypt,Extension appended to encrypted files
+file,RESTORE_FILES_README.txt,Ransom note
+command,vssadmin delete shadows /all /quiet,Shadow copy deletion
+command,wbadmin delete catalog -quiet,Backup catalog deletion
+command,bcdedit /set {default} recoveryenabled No,Windows recovery disabled
